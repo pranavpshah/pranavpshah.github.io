@@ -5,8 +5,8 @@
       value: Pranav Shah
     - name: Label
       value: Robotics Engineer
-    - name: Email
-      value: shah.p.pranav@gmail.com
+    # - name: Email
+    #   value: shah.p.pranav@gmail.com
     - name: LinkedIn
       value: <a href="https://www.linkedin.com/in/pranav-p-shah/">pranav-p-shah</a>
     - name: GitHub
